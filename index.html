@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Data Entry</title>
+    <link rel="stylesheet" href="css/style..css">
+   
+    <style>
+        body {
+            font-family: "Tahoma", sans-serif;
+            background: #131212;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            
+            
+        }
+        .navbar {
+            width: 97%;
+            background:#eca307 ;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            padding: 0;
+            z-index: 999;
+            height: 55px;
+            margin-bottom: 42%;
+            color: white;
+            border-radius: 10px;
+            opacity: 0.8;
+        }
+
+        .list{
+            list-style: none;
+            display: flex;
+            gap: 50px;
+          padding-right: 80px;
+        }
+        a{
+           
+            color: rgb(12, 12, 12);
+            transition: 0.3s;
+        }
+        
+
+        .container {
+            background: rgb(232, 224, 224);
+            padding: 25px 30px;
+            width: 330px;
+            border-radius: 15px;
+            box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+            direction: ltr;
+            margin-top: 90px;
+            position: absolute;
+            right: 180px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 22px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #444;
+            margin-left: 10px;
+           
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        
+            
+        }
+        img{
+         
+      position: absolute;
+      bottom: 50px;
+         
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #ffcb00;
+            border: none;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #e0b300;
+            transform: translateY(-2px);
+        }
+        
+     .div1{
+        width: 500px;
+        height: 700px;
+        position: absolute;
+        left: 140px;
+        top: 90px;
+        
+       
+       
+     } 
+     .title1{
+        font-size:50px;
+        color: rgb(212, 100, 21);
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+     }
+     .logo{
+        color: black;
+        padding-left: 20px;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        font-size: 20px;
+     }
+     p{
+        color: rgb(178, 181, 184);
+        text-align: center;
+     }
+     a:hover{
+        color: rgb(238, 234, 231);
+     }
+     
+       @media (max-width: 768px) {
+
+    body {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        height: auto;
+        padding-top: 120px;
+    }
+
+    .navbar {
+        width: 90%;
+        height: 60px;
+        border-radius: 10;
+        padding: 0px 20px;
+        
+       
+        top: 5px;
+      
+    }
+
+    .list {
+        gap: 20px;
+        padding-right: 20px;
+    }
+
+    .container {
+        width: 80%;
+        right: 0;
+        position: static;
+        margin-top: 20px;
+    }
+
+    .div1 {
+        width: 90%;
+        left: 0;
+        position: static;
+        text-align: center;
+    }
+
+    img {
+        width: 80%;
+        position: static;
+        margin-top: 20px;
+    }
+
+    .title1 {
+        font-size: 35px;
+    }
+}
+        
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Car Sharing</div>
+         <ul class="list">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Rent</a></li>
+    <li><a href="#">Cars</a></li>
+    <li><a href="#">Contact</a></li>
+    </nav>
+    
+   
+
+<div class="div1">
+    <h2 class="title1">Book in seconds.</h2>
+
+    <h2 class="title1">Ride in minutes.</h2>
+
+    <p>"Drive smart, share easy. Access cars when you need them, save money, and reduce your footprint—all at your fingertips."</p>
+
+   <img src="c:\Users\PC\Desktop\car data entry\images\car.png"alt="car image">
+</div>
+<div class="container">
+    <h2>Enter Car Data</h2>
+
+    <form id="carForm">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <label>ID:</label>
+        <input type="text" id="id" required>
+
+        <label>License:</label>
+        <input type="text" id="license" required>
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone" required>
+
+        <button type="submit">Save + Send signal</button>
+    </form>
+</div>
+
+<!-- Firebase + Script -->
+<script type="module">
+    const firebaseConfig = {
+        apiKey: "AIzaSyAKsKQmXoMakEthUC0j4-U8UJElr5HBUMM",
+        authDomain: "car-sharing-3f105.firebaseapp.com",
+        databaseURL: "https://car-sharing-3f105-default-rtdb.firebaseio.com",
+        projectId: "car-sharing-3f105",
+        storageBucket: "car-sharing-3f105.firebasestorage.app",
+        messagingSenderId: "742205950134",
+        appId: "1:742205950134:web:3eeab0ef0026c51f1efe17"
+    };
+
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getDatabase, ref, set } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+    const app = initializeApp(firebaseConfig);
+    const db = getDatabase(app);
+
+    document.getElementById("carForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const id = document.getElementById("id").value;
+        const license = document.getElementById("license").value;
+        const phone = document.getElementById("phone").value;
+
+        set(ref(db, "last_action"), {
+            name: name,
+            id: id,
+            license: license,
+            phone: phone,
+            timestamp: Date.now()
+        });
+
+        set(ref(db, "signal"), 1);
+
+        alert("The data was saved and the signal was sent successfully ✔");
+    });
+</script>
+
+</body>
+</html> 
